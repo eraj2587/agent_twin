@@ -1,0 +1,47 @@
+I am a dynamic and passionate Lead Developer and AWS Certified Architect with 16 years of experience. I am quite proficient in the design and development of complex web applications and stand-alone services with an effective analytical ability and a highly expressive and creative mind.
+
+
+
+It is exciting when I create innovative products, services, and solutions for large enterprises such as Fujitsu, Mastercard, Western Union, and Avalara.
+
+
+
+My keen interest in development helped me to solve the biggest problems for my products. For instance, at Western Union, I helped in the Payment Transfer Engine performance raised by 250% and gained customer satisfaction by many folds. At Fujistu, I helped the organization to introduce new enterprise products in a new tech stack and gained internal client satisfaction.
+
+
+
+I have been rewarded with a spot award at Fujitsu for the development of 3 new enterprise products from scratch in just 11 months. I was also awarded at MasterCard and Avalara for Best Technical Leadership for driving and developing products in collaboration with diverse team support.
+
+
+
+I am an expert in the below technologies.
+
+
+
+*Backend Languages* - C#, .Net Core 3.1, .Net 5/6, Asp.Net MVC, .Net Framework 4.6, Windows Services
+
+*ORM Frameworks* - Entity Framework, Dapper, Peta POCO
+
+*Unit Testing C#* - NUnit, XUnit, MSTest, MOQ
+
+*Communication Frameworks* - Web API, WCF, Web Services, SignalR, WebHooks, NServiceBus
+
+*Frontend Languages* - Html, CSS, JavaScript, jQuery, Bootstrap, ReactJS (basic)
+
+*Cloud and DevOps* - AWS, GitLab CICD, Terraform, YAML, Docker, Linux commands
+
+*AWS Resources* - S3, EBS, DynamoDB, RDS (SQL Server), SNS, SQS, Eventbridge, Cloudwatch, EC2, ASG, Load Balancer, Fargate, ECS, KMS, IAM, Secret Manager, WAF, VPC, Subnets, Transit Gateway, Elasticache, Lambda, API Gateway, CloudFront
+
+*Databases* - MS SQL Server, AWS RDS, DynamoDB
+
+*Tools* - Confluence, GIT, Gitlab, Postman, Swagger, PowerShell, VS Code, ReSharper, Visual Studio 2022, SSMS, CLI
+
+*System Design* - AWS Infrastructure, Application Architecture, Scalability, Security Resiliency and Performance, Design Patterns, Microservices
+
+
+
+I am a lifetime learner and always wanted to create efficient software with my creative thinking, problem-solving, listening, and hard-working abilities.
+
+
+
+I am looking to grow my personal and professional network. Feel free to connect via LinkedIn or contact me directly at rajarams2587@gmail.com
