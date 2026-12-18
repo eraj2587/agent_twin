@@ -9,12 +9,13 @@ Deployed version of this service available at https://agent-twin-apb0.onrender.c
 You can deploy on https://dashboard.render.com/
 
 
-Installation and run steps
-1. Go to project directory 
-2. Download UV curl -LsSf https://astral.sh/uv/install.sh | sh
-3. uv venv
-4. uv pip install -r requirements.txt     # install into it
-5. uv run app.py
+Installation and run steps. Run below at project directory
+``` sh
+curl -LsSf https://astral.sh/uv/install.sh | sh
+uv venv
+uv pip install -r requirements.txt     # install into it
+uv run app.py
+```
 
 Prerequisties
 - Need to have google ai api key and you can obtain one from here https://aistudio.google.com/api-keys
